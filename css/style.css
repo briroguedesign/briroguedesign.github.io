@@ -5792,3 +5792,186 @@ body.grindhaus-page .brand-project-header .nav-links a:hover {
 .about-page .about-experience p:last-child {
     margin-bottom: 0;
 }
+
+/* ==================================================
+   SERVICES — CAKE COMPARISON CARDS
+================================================== */
+
+.brand-more .brand-comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    align-items: stretch;
+}
+
+
+/* CARD CONTAINERS */
+
+.brand-more .comparison-card {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    min-height: 0;
+
+    padding: clamp(20px, 3vw, 40px);
+
+    background: #D9E6FD;
+    color: #0019FF;
+
+    border-radius: 30px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+
+/* CAKE IMAGES */
+
+.brand-more .comparison-image {
+    width: 100%;
+    aspect-ratio: 6 / 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+
+    margin-bottom: 24px;
+}
+
+.brand-more .comparison-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+}
+
+
+/* CARD HEADLINES */
+
+.brand-more .comparison-card h3 {
+    font-family: "Aileron", sans-serif;
+    font-weight: 900;
+
+    font-size: clamp(1.4rem, 3vw, 3rem);
+    line-height: .95;
+    letter-spacing: -.04em;
+
+    color: #0019FF;
+
+    margin: 0 0 24px;
+}
+
+
+/* COMPARISON LIST */
+
+.brand-more .comparison-list {
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin: 0;
+    padding: 0;
+}
+
+.brand-more .comparison-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    font-family: "Aileron", sans-serif;
+    font-weight: 300;
+
+    font-size: clamp(.85rem, 1.5vw, 1.4rem);
+    line-height: 1.25;
+
+    color: #0019FF;
+}
+
+
+/* SHARED ICON STYLING */
+
+.brand-more .comparison-list li::before {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 28px;
+    height: 28px;
+
+    border-radius: 50%;
+    box-sizing: border-box;
+
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+
+/* BEFORE — OUTLINED CROSS */
+
+.brand-more .comparison-before li::before {
+    content: "×";
+
+    background: transparent;
+    border: 2px solid #0019FF;
+    color: #0019FF;
+}
+
+
+/* AFTER — FILLED CHECKMARK */
+
+.brand-more .comparison-after li::before {
+    content: "✓";
+
+    background: #0019FF;
+    color: #FFFFFF;
+}
+
+
+/* ==================================================
+   CAKE COMPARISON — MOBILE
+================================================== */
+
+@media (max-width: 767px) {
+
+    .brand-more .brand-more-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-more .brand-comparison {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .brand-more .comparison-card {
+        padding: 24px;
+        border-radius: 24px;
+    }
+
+    .brand-more .comparison-card h3 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+
+    .brand-more .comparison-list li {
+        font-size: 1rem;
+    }
+
+    .brand-more .comparison-list li::before {
+        width: 24px;
+        height: 24px;
+        font-size: 17px;
+    }
+
+}
