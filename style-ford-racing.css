@@ -1,0 +1,486 @@
+/* ==================================================
+   FORD RACING & BEYOND — PROFESSIONAL PROJECT PAGE
+================================================== */
+
+.ford-project-page {
+    background: var(--off-white);
+    color: var(--blue);
+}
+
+
+/* ------------------------------
+   NAVIGATION
+------------------------------ */
+
+.ford-project-page .ford-project-header {
+    background: var(--blue);
+    color: var(--off-white);
+}
+
+.ford-project-page .ford-project-header .nav-links a {
+    color: var(--off-white);
+}
+
+
+/* ------------------------------
+   SHARED SECTIONS
+------------------------------ */
+
+.ford-project-page .ford-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.ford-project-page .ford-blue {
+    background: var(--blue);
+    color: var(--off-white);
+}
+
+.ford-project-page .ford-white {
+    background: var(--off-white);
+    color: var(--blue);
+}
+
+.ford-project-page .ford-section h1,
+.ford-project-page .ford-section h2,
+.ford-project-page .ford-section h3,
+.ford-project-page .ford-section p {
+    color: inherit;
+}
+
+.ford-project-page .ford-eyebrow {
+    font-family: "Aileron", Arial, sans-serif;
+    font-weight: 400;
+
+    font-size: .8rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+}
+
+.ford-project-page .ford-section h2 {
+    font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+    line-height: .95;
+
+    margin-bottom: 35px;
+}
+
+
+/* ------------------------------
+   PROJECT HERO
+------------------------------ */
+
+.ford-project-page .ford-hero {
+    padding-top: 55px;
+    padding-bottom: 65px;
+}
+
+.ford-project-page .ford-hero h1 {
+    font-size: clamp(4rem, 7vw, 7rem);
+    line-height: .9;
+    letter-spacing: -.06em;
+
+    margin-bottom: 25px;
+}
+
+.ford-project-page .ford-hero-description {
+    font-size: 1.1rem;
+    line-height: 1.4;
+
+    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+
+/* ------------------------------
+   SHARED GALLERIES
+------------------------------ */
+
+.ford-project-page .ford-gallery {
+    display: grid;
+
+    width: 100%;
+    gap: 10px;
+}
+
+.ford-project-page .ford-hero-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ford-project-page .ford-social-gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.ford-project-page .ford-standard-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+
+/* ------------------------------
+   IMAGE PLACEHOLDERS
+------------------------------ */
+
+.ford-project-page .ford-placeholder,
+.ford-project-page .ford-image {
+    width: 100%;
+    min-width: 0;
+
+    overflow: hidden;
+    position: relative;
+}
+
+.ford-project-page .ford-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    font-family: "Aileron", Arial, sans-serif;
+    font-weight: 400;
+    font-size: .9rem;
+
+    text-align: center;
+}
+
+.ford-project-page .ford-blue .ford-placeholder {
+    background: var(--light-periwinkle);
+    color: var(--blue);
+}
+
+.ford-project-page .ford-blue .ford-placeholder:nth-child(even) {
+    background: var(--dark-periwinkle);
+    color: var(--blue);
+}
+
+.ford-project-page .ford-white .ford-placeholder {
+    background: var(--blue);
+    color: var(--off-white);
+}
+
+.ford-project-page .ford-white .ford-placeholder:nth-child(even) {
+    background: var(--light-periwinkle);
+    color: var(--blue);
+}
+
+
+/* IMAGE ASPECT RATIOS */
+
+.ford-project-page .ford-hero-gallery > *,
+.ford-project-page .ford-social-gallery > * {
+    aspect-ratio: 4 / 5;
+}
+
+.ford-project-page .ford-standard-gallery > * {
+    aspect-ratio: 3 / 2;
+}
+
+
+/* ACTUAL IMAGES */
+
+.ford-project-page .ford-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* ------------------------------
+   ABOUT THE WORK
+------------------------------ */
+
+.ford-project-page .ford-project-details {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+
+    padding-bottom: 40px;
+    margin-bottom: 50px;
+
+    border-bottom: 1px solid var(--blue);
+}
+
+.ford-project-page .ford-project-details span {
+    display: block;
+
+    font-size: .8rem;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    margin-bottom: 10px;
+}
+
+.ford-project-page .ford-project-details h3 {
+    font-size: clamp(1.2rem, 2.5vw, 2rem);
+    letter-spacing: -.04em;
+}
+
+.ford-project-page .ford-about-copy {
+    display: grid;
+    grid-template-columns: .75fr 1.25fr;
+
+    gap: 60px;
+    align-items: center;
+
+    margin-bottom: 60px;
+}
+
+.ford-project-page .ford-about-copy h2 {
+    margin-bottom: 0;
+}
+
+.ford-project-page .ford-about-copy p {
+    font-size: 1.1rem;
+    line-height: 1.45;
+
+    max-width: 750px;
+}
+
+.ford-project-page .ford-clients {
+    border-top: 1px solid var(--blue);
+    padding-top: 35px;
+}
+
+.ford-project-page .ford-client-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 25px;
+    align-items: center;
+}
+
+.ford-project-page .ford-client-grid h3 {
+    font-size: clamp(1rem, 2vw, 1.8rem);
+    letter-spacing: -.04em;
+}
+
+
+/* ------------------------------
+   MOTION & ANIMATION
+------------------------------ */
+
+.ford-project-page .ford-motion-grid {
+    display: grid;
+    grid-template-columns: 340px minmax(0, 450px);
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 80px;
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.ford-project-page .ford-motion-frame {
+    width: 100%;
+    max-width: 340px;
+
+    aspect-ratio: 9 / 16;
+
+    overflow: hidden;
+    background: var(--blue);
+}
+
+.ford-project-page .ford-motion-frame .ford-placeholder {
+    width: 100%;
+    height: 100%;
+}
+
+.ford-project-page .ford-motion-frame video,
+.ford-project-page .ford-motion-frame img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.ford-project-page .ford-motion-copy h3 {
+    font-size: clamp(2rem, 3.5vw, 3.5rem);
+    line-height: .95;
+
+    margin-bottom: 25px;
+}
+
+.ford-project-page .ford-motion-copy p {
+    font-size: 1.05rem;
+    line-height: 1.4;
+}
+
+.ford-project-page .ford-motion-copy .ford-eyebrow {
+    font-size: .75rem;
+}
+
+
+/* ------------------------------
+   DISCLAIMER
+------------------------------ */
+
+.ford-project-page .ford-disclaimer {
+    text-align: center;
+
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.ford-project-page .ford-disclaimer p:not(.ford-eyebrow) {
+    max-width: 850px;
+
+    margin: 0 auto 30px;
+
+    font-size: .9rem;
+    line-height: 1.5;
+}
+
+.ford-project-page .ford-disclaimer .button {
+    display: inline-flex;
+
+    background: var(--blue);
+    color: var(--off-white);
+}
+
+
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (max-width: 1024px) {
+
+    .ford-project-page .ford-section {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .ford-project-page .ford-social-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ford-project-page .ford-about-copy {
+        gap: 35px;
+    }
+
+    .ford-project-page .ford-motion-grid {
+        grid-template-columns: 280px minmax(0, 1fr);
+        gap: 45px;
+    }
+
+}
+
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 767px) {
+
+    .ford-project-page .ford-section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .ford-project-page .ford-hero h1 {
+        font-size: clamp(3rem, 12vw, 5rem);
+        line-height: .9;
+    }
+
+    .ford-project-page .ford-section h2 {
+        font-size: clamp(2.2rem, 9vw, 3.5rem);
+        margin-bottom: 25px;
+    }
+
+    .ford-project-page .ford-eyebrow {
+        font-size: .7rem;
+        margin-bottom: 15px;
+    }
+
+    .ford-project-page .ford-hero-description {
+        font-size: .95rem;
+        margin-bottom: 25px;
+    }
+
+    .ford-project-page .ford-gallery {
+        gap: 6px;
+    }
+
+    .ford-project-page .ford-hero-gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .ford-project-page .ford-social-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ford-project-page .ford-standard-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .ford-project-page .ford-placeholder {
+        font-size: .7rem;
+        padding: 10px;
+        overflow-wrap: anywhere;
+    }
+
+    .ford-project-page .ford-project-details {
+        gap: 15px;
+
+        padding-bottom: 25px;
+        margin-bottom: 30px;
+    }
+
+    .ford-project-page .ford-project-details span {
+        font-size: .65rem;
+    }
+
+    .ford-project-page .ford-project-details h3 {
+        font-size: .95rem;
+    }
+
+    .ford-project-page .ford-about-copy {
+        grid-template-columns: 1fr;
+        gap: 20px;
+
+        margin-bottom: 35px;
+    }
+
+    .ford-project-page .ford-about-copy h2 {
+        margin-bottom: 0;
+    }
+
+    .ford-project-page .ford-about-copy p {
+        font-size: .95rem;
+    }
+
+    .ford-project-page .ford-client-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .ford-project-page .ford-motion-grid {
+        grid-template-columns: 1fr;
+        justify-items: center;
+
+        gap: 30px;
+    }
+
+    .ford-project-page .ford-motion-frame {
+        width: 85%;
+        max-width: 280px;
+    }
+
+    .ford-project-page .ford-motion-copy {
+        text-align: center;
+    }
+
+    .ford-project-page .ford-motion-copy p {
+        font-size: .95rem;
+    }
+
+}
