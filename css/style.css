@@ -5858,7 +5858,7 @@ body.grindhaus-page .brand-project-header .nav-links a:hover {
     font-family: "Aileron", sans-serif;
     font-weight: 900;
 
-    font-size: clamp(1.4rem, 3vw, 3rem);
+    font-size: clamp(1.2rem, 2vw, 2rem);
     line-height: .95;
     letter-spacing: -.04em;
 
