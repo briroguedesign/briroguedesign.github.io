@@ -1740,11 +1740,13 @@ p {
 .services-pencil {
     display: block;
 
-    width: 100%;
-    max-width: 450px;
+    width: 120%;
+    max-width: 580px;
     height: auto;
 
     object-fit: contain;
+
+    transform: rotate(-18deg);
 }
 
 
