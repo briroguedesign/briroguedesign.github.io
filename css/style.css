@@ -1724,38 +1724,27 @@ p {
 
 /* HERO POLAROID */
 
+/* ------------------------------
+   SERVICES HERO — PENCIL GRAPHIC
+------------------------------ */
+
 .services-hero-art {
     display: flex;
     align-items: center;
     justify-content: center;
 
     min-height: 400px;
+    min-width: 0;
 }
 
-.services-polaroid-placeholder {
-    width: 270px;
+.services-pencil {
+    display: block;
 
-    padding: 14px 14px 55px;
-
-    background: var(--off-white);
-
-    transform: rotate(11deg);
-
-    box-shadow: 0 15px 30px rgba(0, 0, 0, .08);
-}
-
-.services-polaroid-image {
     width: 100%;
-    aspect-ratio: 1 / 1;
+    max-width: 450px;
+    height: auto;
 
-    background: var(--light-periwinkle);
-    color: var(--blue);
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    font-size: .8rem;
+    object-fit: contain;
 }
 
 
