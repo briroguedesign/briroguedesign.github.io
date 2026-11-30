@@ -76,6 +76,26 @@
     object-fit: contain;
 
     transform: rotate(-18deg);
+
+    animation: pencilReveal 2.5s ease-in-out .4s both;
+}
+
+/* PENCIL REVEAL ANIMATION */
+
+@keyframes pencilReveal {
+    from {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .services-pencil {
+        animation: none;
+    }
 }
 
 .services-list-section {
