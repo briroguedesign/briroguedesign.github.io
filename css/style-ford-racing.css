@@ -500,3 +500,116 @@
     }
 
 }
+
+/* ==================================================
+   PROJECT GALLERY VARIATIONS
+================================================== */
+
+
+/* DIGITAL & SOCIAL — THREE COLUMNS */
+
+.ford-project-page .ford-social-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+
+/* THREE-COLUMN GALLERIES */
+
+.ford-project-page .ford-three-gallery,
+.ford-project-page .ford-sticker-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+
+/* GALLERY SUBHEADINGS */
+
+.ford-project-page .ford-gallery-title {
+    font-size: clamp(1.4rem, 2.5vw, 2.2rem);
+    font-weight: 900;
+    letter-spacing: -.04em;
+
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+
+/* STICKER GALLERY */
+
+.ford-project-page .ford-sticker-gallery .ford-image {
+    aspect-ratio: 1 / 1;
+
+    background: var(--light-periwinkle);
+    padding: 25px;
+}
+
+.ford-project-page .ford-sticker-gallery img {
+    object-fit: contain;
+}
+
+
+/* THREE-COLUMN IMAGE PROPORTIONS */
+
+.ford-project-page .ford-three-gallery .ford-image {
+    aspect-ratio: 3 / 2;
+}
+
+
+/* FULL-WIDTH FEATURE IMAGE */
+
+.ford-project-page .ford-standard-gallery .ford-full-width {
+    grid-column: 1 / -1;
+    aspect-ratio: auto;
+}
+
+.ford-project-page .ford-full-width img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* PRESERVE COMPLETE ARTWORK */
+
+.ford-project-page .ford-gallery .ford-image {
+    min-height: 0;
+}
+
+.ford-project-page .ford-gallery .ford-image img {
+    object-fit: contain;
+}
+
+
+/* ==================================================
+   RESPONSIVE GALLERIES
+================================================== */
+
+@media (max-width: 1024px) {
+
+    .ford-project-page .ford-social-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .ford-project-page .ford-three-gallery,
+    .ford-project-page .ford-sticker-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .ford-project-page .ford-social-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ford-project-page .ford-gallery-title {
+        font-size: 1.5rem;
+        margin-top: 30px;
+        margin-bottom: 15px;
+    }
+
+    .ford-project-page .ford-sticker-gallery .ford-image {
+        padding: 20px;
+    }
+
+}
