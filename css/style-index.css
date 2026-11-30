@@ -608,12 +608,10 @@
     }
 
 .why-circle {
-        position: absolute;
-        top: 4px;
-        right: 0;
-        width: 105px;
-        height: 105px;
-        display: block;
+        top: clamp(18px, 6vw, 40px);
+        right: 20px;
+        width: clamp(90px, 21vw, 140px);
+        height: auto;
     }
 
 .why-circle img {
