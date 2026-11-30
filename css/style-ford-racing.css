@@ -343,6 +343,116 @@
 
     margin-bottom: 15px;
 }
+/* ==================================================
+   PRINT & EXPERIENTIAL GALLERIES
+================================================== */
+
+.ford-project-page .ford-print-vertical,
+.ford-project-page .ford-print-flyers,
+.ford-project-page .ford-print-cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    gap: 16px;
+}
+
+
+/* SPACING BETWEEN ROWS */
+
+.ford-project-page .ford-print-flyers,
+.ford-project-page .ford-print-cards {
+    margin-top: 16px;
+}
+
+
+/* IMAGE CONTAINERS */
+
+.ford-project-page .ford-print-vertical .ford-image,
+.ford-project-page .ford-print-flyers .ford-image,
+.ford-project-page .ford-print-cards .ford-image {
+    width: auto;
+    height: auto;
+    min-width: 0;
+
+    aspect-ratio: auto;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+
+/* ORIGINAL IMAGE PROPORTIONS */
+
+.ford-project-page .ford-print-vertical .ford-image img,
+.ford-project-page .ford-print-flyers .ford-image img,
+.ford-project-page .ford-print-cards .ford-image img {
+    display: block;
+
+    width: auto;
+    max-width: 100%;
+
+    height: auto;
+    object-fit: contain;
+
+    border-radius: inherit;
+}
+
+
+/* VERTICAL SIGNAGE & POSTERS */
+
+.ford-project-page .ford-print-vertical .ford-image img {
+    height: clamp(200px, 35vw, 550px);
+}
+
+
+/* IMSA FLYERS */
+
+.ford-project-page .ford-print-flyers .ford-image img {
+    height: clamp(200px, 35vw, 550px);
+}
+
+
+/* SEASON'S GREETINGS CARDS */
+
+.ford-project-page .ford-print-cards .ford-image img {
+    height: clamp(150px, 22vw, 340px);
+}
+
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 767px) {
+
+    .ford-project-page .ford-print-vertical,
+    .ford-project-page .ford-print-flyers,
+    .ford-project-page .ford-print-cards {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .ford-project-page .ford-print-flyers,
+    .ford-project-page .ford-print-cards {
+        margin-top: 10px;
+    }
+
+    .ford-project-page .ford-print-vertical .ford-image,
+    .ford-project-page .ford-print-flyers .ford-image,
+    .ford-project-page .ford-print-cards .ford-image {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .ford-project-page .ford-print-vertical .ford-image img,
+    .ford-project-page .ford-print-flyers .ford-image img,
+    .ford-project-page .ford-print-cards .ford-image img {
+        width: 100%;
+        height: auto;
+    }
+
+}
 
 /* ------------------------------
    DISCLAIMER
@@ -370,6 +480,7 @@
     background: var(--blue);
     color: var(--off-white);
 }
+
 
 
 /* ==================================================
