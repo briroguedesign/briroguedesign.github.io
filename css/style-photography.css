@@ -1,0 +1,311 @@
+/* BRIROGUE DESIGN | PHOTOGRAPHY */
+
+.photo-hero {
+    background: var(--blue);
+    color: var(--off-white);
+}
+
+.photo-hero-content {
+    min-height: 520px;
+
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+    gap: 80px;
+
+    padding-top: 70px;
+    padding-bottom: 80px;
+}
+
+.photo-hero-copy h1 {
+    font-size: clamp(6rem, 9vw, 10rem);
+    line-height: .78;
+}
+
+.photo-hero-copy p {
+    width: 480px;
+    max-width: 100%;
+
+    margin-top: 45px;
+
+    font-size: 1.15rem;
+    line-height: 1.25;
+}
+
+.photo-hero-image-placeholder {
+    width: 100%;
+    height: 370px;
+
+    border: 2px dashed var(--off-white);
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: .8rem;
+    opacity: .65;
+}
+
+.photo-gallery-section {
+    background: var(--off-white);
+
+    padding-top: 70px;
+    padding-bottom: 100px;
+}
+
+.photo-gallery {
+    column-count: 3;
+    column-gap: 10px;
+}
+
+.photo-gallery-item {
+    display: inline-block;
+
+    width: 100%;
+    margin-bottom: 10px;
+
+    break-inside: avoid;
+}
+
+.photo-gallery-item img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+}
+
+.photo-placeholder {
+    display: inline-flex;
+
+    width: 100%;
+    margin-bottom: 10px;
+
+    align-items: center;
+    justify-content: center;
+
+    break-inside: avoid;
+
+    background: var(--light-periwinkle);
+    color: var(--blue);
+
+    font-size: .8rem;
+}
+
+.photo-placeholder.landscape {
+    aspect-ratio: 16 / 10;
+}
+
+.photo-placeholder.portrait {
+    aspect-ratio: 4 / 5;
+}
+
+.photo-placeholder.square {
+    aspect-ratio: 1 / 1;
+}
+
+@media (max-width: 1024px) and (min-width: 701px) {
+.photo-hero-content {
+        grid-template-columns: 1fr .9fr;
+        gap: 45px;
+        min-height: 470px;
+    }
+
+.photo-hero-copy h1 {
+        font-size: clamp(5.5rem, 9vw, 7rem);
+    }
+
+.photo-hero-image-placeholder {
+        height: 310px;
+    }
+
+.photo-gallery {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 700px) {
+.photo-hero-content {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 38px;
+        padding-top: 50px;
+        padding-bottom: 55px;
+    }
+
+.photo-hero-copy,
+.photo-hero-copy p {
+        width: 100%;
+    }
+
+.photo-hero-copy h1 {
+        font-size: clamp(3.8rem, 17vw, 5.2rem);
+        line-height: .85;
+    }
+
+.photo-hero-copy p {
+        margin-top: 28px;
+        font-size: .95rem;
+    }
+
+.photo-hero-image-placeholder {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 10;
+        border-radius: 16px;
+    }
+
+.photo-gallery-section {
+        padding-top: 25px;
+        padding-bottom: 65px;
+    }
+
+.photo-gallery {
+        column-count: 1;
+        column-gap: 0;
+    }
+
+.photo-gallery-item,
+.photo-placeholder {
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 767px) {
+.photo-hero-content {
+        gap: 30px;
+        padding-top: 44px;
+        padding-bottom: 50px;
+    }
+
+.photo-hero-copy h1 {
+        width: 100%;
+        max-width: 100%;
+        font-size: clamp(3.1rem, 13.5vw, 4.5rem);
+        line-height: .78;
+        letter-spacing: -.055em;
+        white-space: normal;
+    }
+
+.photo-hero-copy p {
+        margin-top: 22px;
+    }
+}
+
+.photography-page .photo-gallery-item {
+    cursor: zoom-in;
+}
+
+.photography-page #photoLightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+
+    box-sizing: border-box;
+    padding: 65px 75px;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.95);
+    overflow: hidden;
+}
+
+.photography-page #photoLightbox.is-open {
+    display: flex;
+}
+
+.photography-page #photoLightbox .lightbox-image {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+
+    margin: 0;
+    border-radius: 0;
+}
+
+.photography-page #photoLightbox button {
+    position: absolute;
+    z-index: 2;
+
+    background: transparent;
+    color: #ffffff;
+    border: none;
+
+    cursor: pointer;
+    font-family: inherit;
+    line-height: 1;
+}
+
+.photography-page .lightbox-close {
+    top: 20px;
+    right: 25px;
+    font-size: 42px;
+}
+
+.photography-page .lightbox-prev,
+.photography-page .lightbox-next {
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 55px;
+    padding: 12px;
+}
+
+.photography-page .lightbox-prev {
+    left: 15px;
+}
+
+.photography-page .lightbox-next {
+    right: 15px;
+}
+
+.photography-page .lightbox-counter {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    color: #ffffff;
+    font-size: 13px;
+    letter-spacing: .12em;
+}
+
+@media (max-width: 767px) {
+.photography-page #photoLightbox {
+        padding: 65px 15px;
+    }
+
+.photography-page .lightbox-close {
+        top: 15px;
+        right: 15px;
+        font-size: 36px;
+    }
+
+.photography-page .lightbox-prev,
+.photography-page .lightbox-next {
+        font-size: 36px;
+        padding: 10px;
+        background: rgba(0, 0, 0, .4);
+        border-radius: 8px;
+    }
+
+.photography-page .lightbox-prev {
+        left: 5px;
+    }
+
+.photography-page .lightbox-next {
+        right: 5px;
+    }
+}
