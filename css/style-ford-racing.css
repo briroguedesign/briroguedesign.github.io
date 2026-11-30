@@ -1,5 +1,5 @@
 /* ==================================================
-FORD RACING & BEYOND â€” PROFESSIONAL PROJECT PAGE
+FORD RACING & BEYOND Ã¢â‚¬â€ PROFESSIONAL PROJECT PAGE
 ================================================== */
 
 .ford-project-page {
@@ -523,7 +523,7 @@ PROJECT GALLERY VARIATIONS
     object-fit: contain;
 }
 
-/* STICKERS â€” supports both old and new HTML wrappers */
+/* STICKERS Ã¢â‚¬â€ supports both old and new HTML wrappers */
 .ford-project-page .ford-sticker-gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -749,9 +749,7 @@ MOBILE
     }
 }
 
-/* APPAREL & LIVERY — ROUNDED CORNERS */
-
-/* APPAREL & LIVERY — ROUNDED CORNERS */
+/* APPAREL & LIVERY â€” ROUNDED CORNERS */
 
 .ford-project-page .ford-three-gallery .ford-image,
 .ford-project-page .ford-white .ford-standard-gallery .ford-image {
@@ -784,4 +782,44 @@ MOBILE
         clip-path: inset(0 round 10px);
     }
 
+}
+
+
+/* ==================================================
+GLOBAL CARING MONTH â€” SQUARE GALLERY
+================================================== */
+
+.ford-project-page .ford-caring-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.ford-project-page .ford-caring-gallery .ford-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.ford-project-page .ford-caring-gallery .ford-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+@media (max-width: 767px) {
+    .ford-project-page .ford-caring-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .ford-project-page .ford-caring-gallery .ford-image {
+        border-radius: 10px;
+    }
 }
