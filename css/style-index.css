@@ -859,3 +859,22 @@
         max-width: 100px;
     }
 }
+
+/* MOBILE — WHY DESIGN MATTERS STICKER */
+
+@media (max-width: 767px) {
+
+    .why-circle {
+        top: clamp(18px, 6vw, 40px);
+        right: 0;
+
+        width: clamp(90px, 21vw, 140px);
+        height: auto;
+    }
+
+    .why-circle img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
