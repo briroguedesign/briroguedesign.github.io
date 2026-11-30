@@ -748,3 +748,30 @@ MOBILE
         border-radius: 10px;
     }
 }
+
+/* APPAREL & LIVERY — ROUNDED CORNERS */
+
+.ford-project-page .ford-three-gallery .ford-image,
+.ford-project-page .ford-standard-gallery .ford-image {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.ford-project-page .ford-three-gallery img,
+.ford-project-page .ford-standard-gallery img {
+    display: block;
+    border-radius: 16px;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .ford-project-page .ford-three-gallery .ford-image,
+    .ford-project-page .ford-standard-gallery .ford-image,
+    .ford-project-page .ford-three-gallery img,
+    .ford-project-page .ford-standard-gallery img {
+        border-radius: 10px;
+    }
+
+}
