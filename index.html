@@ -551,6 +551,87 @@
 
 </div>
 
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const notice = document.getElementById("mobileNotice");
+
+    const closeButton = notice.querySelector(
+        ".mobile-notice-close"
+    );
+
+    const continueButton = notice.querySelector(
+        ".mobile-notice-button"
+    );
+
+    const isMobileDevice =
+        /Android|iPhone|iPad|iPod|Mobile|Tablet/i.test(
+            navigator.userAgent
+        ) ||
+        (
+            navigator.platform === "MacIntel" &&
+            navigator.maxTouchPoints > 1
+        );
+
+    let dismissed = false;
+
+    try {
+        dismissed = sessionStorage.getItem(
+            "mobileNoticeDismissed"
+        ) === "true";
+    } catch (error) {}
+
+    let previousFocus;
+
+    if (isMobileDevice && !dismissed) {
+        previousFocus = document.activeElement;
+
+        notice.hidden = false;
+        document.body.classList.add("mobile-notice-open");
+
+        continueButton.focus();
+    }
+
+    function closeNotice() {
+        notice.hidden = true;
+        document.body.classList.remove("mobile-notice-open");
+
+        try {
+            sessionStorage.setItem(
+                "mobileNoticeDismissed", "true"
+            );
+        } catch (error) {}
+
+        if (previousFocus) {
+            previousFocus.focus();
+        }
+    }
+
+    closeButton.addEventListener("click", closeNotice);
+    continueButton.addEventListener("click", closeNotice);
+
+    document.addEventListener("keydown", function (event) {
+
+        if (notice.hidden) return;
+
+        if (event.key === "Escape") {
+            closeNotice();
+        }
+
+        if (event.key === "Tab") {
+            event.preventDefault();
+
+            if (document.activeElement === closeButton) {
+                continueButton.focus();
+            } else {
+                closeButton.focus();
+            }
+        }
+    });
+
+});
+</script>
+
 </body>
 
 </html>
