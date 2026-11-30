@@ -54,8 +54,7 @@ SHARED SECTIONS
 
     font-size: .8rem;
     letter-spacing: .06em;
-    text-transform: uppercase;
-
+    
     margin-bottom: 20px;
 }
 
@@ -204,7 +203,7 @@ ABOUT THE WORK
 
     font-size: .8rem;
     font-weight: 400;
-    text-transform: uppercase;
+    
 
     margin-bottom: 10px;
 }
