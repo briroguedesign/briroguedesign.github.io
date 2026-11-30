@@ -665,3 +665,47 @@
         object-fit: contain;
     }
 }
+/* MOBILE — TOOLS STRIP OVERFLOW FIX */
+
+@media (max-width: 767px) {
+
+    .tools-strip {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 20px 16px;
+    }
+
+    .tools-strip h3 {
+        min-width: 0;
+        white-space: normal;
+    }
+
+    .tools-list {
+        display: grid;
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+        width: 100%;
+        min-width: 0;
+        gap: 6px;
+        align-items: center;
+        justify-items: center;
+    }
+
+    .tools-list img {
+        width: 100%;
+        max-width: 34px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .tools-list .tool-mug {
+        width: 100%;
+        max-width: 44px;
+        height: auto;
+    }
+
+    .tool-plus {
+        font-size: 1.2rem;
+    }
+}
