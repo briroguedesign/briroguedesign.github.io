@@ -797,3 +797,52 @@
     }
 
 }
+
+/* MOBILE HERO REFINEMENTS */
+
+@media (max-width: 767px) {
+
+    .hero {
+        position: relative;
+        min-height: auto;
+        overflow: hidden;
+        padding-bottom: 150px;
+    }
+
+    .hero-drawn-elements {
+        position: absolute;
+        top: auto;
+        bottom: 25px;
+        right: 5%;
+
+        width: 32%;
+        max-width: 140px;
+
+        margin: 0;
+        transform: rotate(10deg);
+        pointer-events: none;
+    }
+
+    .hero-drawn-elements img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+/* SMALLER PHONES */
+
+@media (max-width: 375px) {
+
+    .hero {
+        padding-bottom: 130px;
+    }
+
+    .hero-drawn-elements {
+        width: 30%;
+        max-width: 115px;
+        bottom: 20px;
+    }
+
+}
