@@ -878,3 +878,123 @@
         height: auto;
     }
 }
+
+/* ==============================
+   MOBILE VIEWING NOTICE
+   ============================== */
+
+.mobile-notice[hidden] {
+    display: none !important;
+}
+
+.mobile-notice {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+    background: rgba(0, 8, 173, 0.55);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+.mobile-notice-card {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    max-height: 85dvh;
+    overflow-y: auto;
+    box-sizing: border-box;
+
+    padding: 32px;
+    border-radius: 24px;
+
+    background: #F5F4F2;
+    color: #0019FF;
+
+    animation: mobileNoticeIn 0.35s ease-out;
+}
+
+.mobile-notice-star {
+    display: block;
+    font-size: 3rem;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.mobile-notice-card h2 {
+    font-size: clamp(2.2rem, 8vw, 3rem);
+    line-height: 0.95;
+    letter-spacing: -0.055em;
+    margin: 0 0 24px;
+    color: #0019FF;
+}
+
+.mobile-notice-card p {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0 0 16px;
+    color: #0019FF;
+}
+
+.mobile-notice-close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+
+    border: none;
+    background: none;
+    color: #0019FF;
+
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.mobile-notice-button {
+    display: block;
+    width: 100%;
+    padding: 15px 20px;
+    margin-top: 25px;
+
+    border: none;
+    border-radius: 100px;
+
+    background: #0019FF;
+    color: #F5F4F2;
+
+    font-family: inherit;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.mobile-notice-card .mobile-notice-signoff {
+    margin: 18px 0 0;
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+body.mobile-notice-open {
+    overflow: hidden;
+}
+
+@keyframes mobileNoticeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mobile-notice-card {
+        animation: none;
+    }
+}
