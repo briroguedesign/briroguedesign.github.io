@@ -260,16 +260,32 @@
 
 .ford-project-page .ford-motion-grid {
     display: grid;
-    grid-template-columns: 340px minmax(0, 450px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 
-    justify-content: center;
-    align-items: center;
+    gap: 50px;
+    align-items: start;
 
-    gap: 80px;
+    width: 100%;
 
     padding-top: 15px;
     padding-bottom: 15px;
 }
+
+
+/* INDIVIDUAL MOTION PROJECT */
+
+.ford-project-page .ford-motion-project {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
+    gap: 30px;
+    align-items: center;
+
+    min-width: 0;
+}
+
+
+/* VERTICAL MEDIA FRAME */
 
 .ford-project-page .ford-motion-frame {
     width: 100%;
@@ -301,22 +317,32 @@
     border-radius: inherit;
 }
 
-.ford-project-page .ford-motion-copy h3 {
-    font-size: clamp(2rem, 3.5vw, 3.5rem);
-    line-height: .95;
 
-    margin-bottom: 25px;
+/* PROJECT DESCRIPTION */
+
+.ford-project-page .ford-motion-copy {
+    min-width: 0;
+}
+
+.ford-project-page .ford-motion-copy h3 {
+    font-size: clamp(1.5rem, 2.3vw, 2.8rem);
+    line-height: .95;
+    letter-spacing: -.05em;
+
+    margin-bottom: 20px;
 }
 
 .ford-project-page .ford-motion-copy p {
-    font-size: 1.05rem;
+    font-size: 1rem;
     line-height: 1.4;
 }
 
 .ford-project-page .ford-motion-copy .ford-eyebrow {
-    font-size: .75rem;
-}
+    font-size: .7rem;
+    line-height: 1.4;
 
+    margin-bottom: 15px;
+}
 
 /* ------------------------------
    DISCLAIMER
@@ -352,25 +378,22 @@
 
 @media (max-width: 1024px) {
 
-    .ford-project-page .ford-section {
-        padding-top: 50px;
-        padding-bottom: 50px;
-    }
-
-    .ford-project-page .ford-social-gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .ford-project-page .ford-about-copy {
-        gap: 35px;
-    }
-
     .ford-project-page .ford-motion-grid {
-        grid-template-columns: 280px minmax(0, 1fr);
-        gap: 45px;
-    }
+    grid-template-columns: 1fr;
+    gap: 50px;
+}
+
+.ford-project-page .ford-motion-project {
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 35px;
+}
+
+.ford-project-page .ford-motion-copy {
+    max-width: 450px;
+}
 
 }
+
 
 
 /* ==================================================
@@ -477,28 +500,38 @@
     }
 
 
-    /* MOTION & ANIMATION */
+   /* MOTION & ANIMATION */
 
-    .ford-project-page .ford-motion-grid {
-        grid-template-columns: 1fr;
-        justify-items: center;
+.ford-project-page .ford-motion-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+}
 
-        gap: 30px;
-    }
+.ford-project-page .ford-motion-project {
+    grid-template-columns: 1fr;
+    justify-items: center;
 
-    .ford-project-page .ford-motion-frame {
-        width: 85%;
-        max-width: 280px;
-    }
+    gap: 25px;
+}
 
-    .ford-project-page .ford-motion-copy {
-        text-align: center;
-    }
+.ford-project-page .ford-motion-frame {
+    width: 85%;
+    max-width: 280px;
 
-    .ford-project-page .ford-motion-copy p {
-        font-size: .95rem;
-    }
+    border-radius: 10px;
+}
 
+.ford-project-page .ford-motion-copy {
+    text-align: center;
+    max-width: 350px;
+}
+
+.ford-project-page .ford-motion-copy h3 {
+    font-size: 2rem;
+}
+
+.ford-project-page .ford-motion-copy p {
+    font-size: .95rem;
 }
 
 /* ==================================================
