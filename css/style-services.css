@@ -902,3 +902,50 @@
         font-size: 17px;
     }
 }
+
+/* CAKE COMPARISON — CHECKMARKS & X ICONS */
+
+.brand-more .comparison-list li::before {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* X icons — plain cake */
+
+.brand-more .comparison-before li::before,
+.brand-more .comparison-card:first-child .comparison-list li::before {
+    content: "\00D7";
+    background: transparent;
+    border: 2px solid #0019FF;
+    color: #0019FF;
+}
+
+/* Checkmarks — branded cake */
+
+.brand-more .comparison-after li::before,
+.brand-more .comparison-card:last-child .comparison-list li::before {
+    content: "\2713";
+    background: #0019FF;
+    border: 2px solid #0019FF;
+    color: #FFFFFF;
+}
+
+/* Mobile sizing */
+
+@media (max-width: 767px) {
+    .brand-more .comparison-list li::before {
+        width: 24px;
+        height: 24px;
+        font-size: 17px;
+    }
+}
