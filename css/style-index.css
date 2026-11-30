@@ -738,22 +738,7 @@
     }
 }
 
-@media (max-width: 767px) {
-.hero-drawn-elements {
-        position: relative;
 
-        top: auto;
-        right: auto;
-
-        transform: none;
-
-        width: 42%;
-        max-width: 180px;
-
-        align-self: flex-end;
-        margin-top: 25px;
-    }
-}
 
 @media (prefers-reduced-motion: reduce) {
 .hero-drawn-elements img {
@@ -798,51 +783,79 @@
 
 }
 
-/* MOBILE HERO REFINEMENTS */
-
+/* MOBILE HERO â€” TEXT AND DRAWING SIDE BY SIDE */
 @media (max-width: 767px) {
-
     .hero {
-        position: relative;
         min-height: auto;
-        overflow: hidden;
-        padding-bottom: 150px;
+        padding-bottom: 0;
+    }
+
+    .hero-content {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 30%);
+        grid-template-rows: auto auto auto;
+        column-gap: 12px;
+        align-items: start;
+        justify-content: stretch;
+        padding-top: 42px;
+        padding-bottom: 40px;
+    }
+
+    .hero h1 {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        min-width: 0;
+        font-size: clamp(3rem, 19vw, 5.8rem);
+    }
+
+    .hero-description {
+        grid-column: 1;
+        grid-row: 2;
+        width: 100%;
+        min-width: 0;
+        margin-top: 28px;
+    }
+
+    .hero .button {
+        grid-column: 1;
+        grid-row: 3;
+        justify-self: start;
+        align-self: start;
+        max-width: 100%;
+        margin-top: 24px;
+        white-space: normal;
+        text-align: center;
     }
 
     .hero-drawn-elements {
-        position: absolute;
-        top: auto;
-        bottom: 25px;
-        right: 5%;
-
-        width: 32%;
-        max-width: 140px;
-
+        position: relative;
+        grid-column: 2;
+        grid-row: 2 / 4;
+        inset: auto;
+        align-self: center;
+        justify-self: center;
+        width: 100%;
+        max-width: 135px;
+        min-width: 0;
         margin: 0;
-        transform: rotate(10deg);
-        pointer-events: none;
+        transform: rotate(8deg) scale(.88);
     }
 
     .hero-drawn-elements img {
-        display: block;
         width: 100%;
         height: auto;
+        max-height: 190px;
+        object-fit: contain;
     }
-
 }
 
-/* SMALLER PHONES */
-
 @media (max-width: 375px) {
-
-    .hero {
-        padding-bottom: 130px;
+    .hero-content {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 25%);
+        column-gap: 8px;
     }
 
     .hero-drawn-elements {
-        width: 30%;
-        max-width: 115px;
-        bottom: 20px;
+        max-width: 100px;
     }
-
 }
