@@ -1,5 +1,5 @@
 /* ==================================================
-   FORD RACING & BEYOND — PROFESSIONAL PROJECT PAGE
+FORD RACING & BEYOND â€” PROFESSIONAL PROJECT PAGE
 ================================================== */
 
 .ford-project-page {
@@ -9,7 +9,7 @@
 
 
 /* ------------------------------
-   NAVIGATION
+NAVIGATION
 ------------------------------ */
 
 .ford-project-page .ford-project-header {
@@ -23,7 +23,7 @@
 
 
 /* ------------------------------
-   SHARED SECTIONS
+SHARED SECTIONS
 ------------------------------ */
 
 .ford-project-page .ford-section {
@@ -68,7 +68,7 @@
 
 
 /* ------------------------------
-   PROJECT HERO
+PROJECT HERO
 ------------------------------ */
 
 .ford-project-page .ford-hero {
@@ -94,7 +94,7 @@
 
 
 /* ------------------------------
-   SHARED GALLERIES
+SHARED GALLERIES
 ------------------------------ */
 
 .ford-project-page .ford-gallery {
@@ -118,7 +118,7 @@
 
 
 /* ------------------------------
-   IMAGE CONTAINERS & PLACEHOLDERS
+IMAGE CONTAINERS & PLACEHOLDERS
 ------------------------------ */
 
 .ford-project-page .ford-placeholder,
@@ -152,7 +152,7 @@
 
 
 /* ------------------------------
-   IMAGE ASPECT RATIOS
+IMAGE ASPECT RATIOS
 ------------------------------ */
 
 .ford-project-page .ford-hero-gallery > *,
@@ -166,7 +166,7 @@
 
 
 /* ------------------------------
-   IMAGES, GIFS & VIDEOS
+IMAGES, GIFS & VIDEOS
 ------------------------------ */
 
 .ford-project-page .ford-image img,
@@ -184,7 +184,7 @@
 
 
 /* ------------------------------
-   ABOUT THE WORK
+ABOUT THE WORK
 ------------------------------ */
 
 .ford-project-page .ford-project-details {
@@ -255,7 +255,7 @@
 
 
 /* ------------------------------
-   MOTION & ANIMATION
+MOTION & ANIMATION
 ------------------------------ */
 
 .ford-project-page .ford-motion-grid {
@@ -344,7 +344,7 @@
     margin-bottom: 15px;
 }
 /* ==================================================
-   PRINT & EXPERIENTIAL GALLERIES
+PRINT & EXPERIENTIAL GALLERIES
 ================================================== */
 
 .ford-project-page .ford-print-vertical,
@@ -421,7 +421,7 @@
 
 
 /* ==================================================
-   MOBILE
+MOBILE
 ================================================== */
 
 @media (max-width: 767px) {
@@ -455,7 +455,7 @@
 }
 
 /* ------------------------------
-   DISCLAIMER
+DISCLAIMER
 ------------------------------ */
 
 .ford-project-page .ford-disclaimer {
@@ -484,31 +484,113 @@
 
 
 /* ==================================================
-   TABLET
+PROJECT GALLERY VARIATIONS
+================================================== */
+
+.ford-project-page .ford-three-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ford-project-page .ford-three-gallery .ford-image {
+    aspect-ratio: 3 / 2;
+}
+
+.ford-project-page .ford-gallery-title {
+    font-size: clamp(1.4rem, 2.5vw, 2.2rem);
+    font-weight: 900;
+    letter-spacing: -.04em;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.ford-project-page .ford-standard-gallery .ford-full-width {
+    grid-column: 1 / -1;
+    aspect-ratio: auto;
+}
+
+.ford-project-page .ford-full-width img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.ford-project-page .ford-gallery .ford-image {
+    min-height: 0;
+}
+
+/* Preserve artwork in fixed-ratio galleries. */
+.ford-project-page .ford-gallery .ford-image img {
+    object-fit: contain;
+}
+
+/* STICKERS â€” supports both old and new HTML wrappers */
+.ford-project-page .ford-sticker-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+.ford-project-page .ford-sticker-gallery > .ford-sticker-card,
+.ford-project-page .ford-sticker-gallery > .ford-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 1 / 1;
+    background: var(--off-white);
+    border: 1px solid var(--blue);
+    border-radius: 16px;
+    box-sizing: border-box;
+    padding: 30px;
+    overflow: hidden;
+}
+
+.ford-project-page .ford-sticker-gallery > .ford-sticker-card img,
+.ford-project-page .ford-sticker-gallery > .ford-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+/* ==================================================
+TABLET
 ================================================== */
 
 @media (max-width: 1024px) {
 
+    .ford-project-page .ford-social-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+
     .ford-project-page .ford-motion-grid {
-    grid-template-columns: 1fr;
-    gap: 50px;
-}
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
 
-.ford-project-page .ford-motion-project {
-    grid-template-columns: 280px minmax(0, 1fr);
-    gap: 35px;
-}
+    .ford-project-page .ford-motion-project {
+        grid-template-columns: 280px minmax(0, 1fr);
+        gap: 35px;
+    }
 
-.ford-project-page .ford-motion-copy {
-    max-width: 450px;
-}
+    .ford-project-page .ford-motion-copy {
+        max-width: 450px;
+    }
 
 }
 
 
 
 /* ==================================================
-   MOBILE
+MOBILE
 ================================================== */
 
 @media (max-width: 767px) {
@@ -611,194 +693,42 @@
     }
 
 
-   /* MOTION & ANIMATION */
+    /* MOTION & ANIMATION */
 
-.ford-project-page .ford-motion-grid {
-    grid-template-columns: 1fr;
-    gap: 50px;
-}
-
-.ford-project-page .ford-motion-project {
-    grid-template-columns: 1fr;
-    justify-items: center;
-
-    gap: 25px;
-}
-
-.ford-project-page .ford-motion-frame {
-    width: 85%;
-    max-width: 280px;
-
-    border-radius: 10px;
-}
-
-.ford-project-page .ford-motion-copy {
-    text-align: center;
-    max-width: 350px;
-}
-
-.ford-project-page .ford-motion-copy h3 {
-    font-size: 2rem;
-}
-
-.ford-project-page .ford-motion-copy p {
-    font-size: .95rem;
-}
-
-/* ==================================================
-   PROJECT GALLERY VARIATIONS
-================================================== */
-
-
-/* DIGITAL & SOCIAL — THREE COLUMNS */
-
-.ford-project-page .ford-social-gallery {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-
-/* THREE-COLUMN GALLERIES */
-
-.ford-project-page .ford-three-gallery,
-/* ------------------------------
-   STICKER GALLERY
------------------------------- */
-
-.ford-project-page .ford-sticker-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-
-    gap: 16px;
-
-    width: 100%;
-    max-width: 1100px;
-
-    margin: 25px auto;
-}
-
-.ford-project-page .ford-sticker-card {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    width: 100%;
-    aspect-ratio: 1 / 1;
-
-    background: var(--off-white);
-    border: 1px solid var(--blue);
-    border-radius: 16px;
-
-    box-sizing: border-box;
-    padding: 30px;
-    overflow: hidden;
-}
-
-.ford-project-page .ford-sticker-card img {
-    display: block;
-
-    width: 100%;
-    height: 100%;
-
-    object-fit: contain;
-}
-
-
-/* MOBILE */
-
-@media (max-width: 767px) {
-
-    .ford-project-page .ford-sticker-gallery {
-        gap: 8px;
-        margin: 15px auto;
+    .ford-project-page .ford-motion-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
     }
 
-    .ford-project-page .ford-sticker-card {
-        padding: 12px;
+    .ford-project-page .ford-motion-project {
+        grid-template-columns: 1fr;
+        justify-items: center;
+
+        gap: 25px;
+    }
+
+    .ford-project-page .ford-motion-frame {
+        width: 85%;
+        max-width: 280px;
+
         border-radius: 10px;
     }
 
-}
-
-
-/* GALLERY SUBHEADINGS */
-
-.ford-project-page .ford-gallery-title {
-    font-size: clamp(1.4rem, 2.5vw, 2.2rem);
-    font-weight: 900;
-    letter-spacing: -.04em;
-
-    margin-top: 50px;
-    margin-bottom: 20px;
-}
-
-
-/* STICKER GALLERY */
-
-.ford-project-page .ford-sticker-gallery .ford-image {
-    aspect-ratio: 1 / 1;
-
-    background: var(--light-periwinkle);
-    padding: 25px;
-}
-
-.ford-project-page .ford-sticker-gallery img {
-    object-fit: contain;
-}
-
-
-/* THREE-COLUMN IMAGE PROPORTIONS */
-
-.ford-project-page .ford-three-gallery .ford-image {
-    aspect-ratio: 3 / 2;
-}
-
-
-/* FULL-WIDTH FEATURE IMAGE */
-
-.ford-project-page .ford-standard-gallery .ford-full-width {
-    grid-column: 1 / -1;
-    aspect-ratio: auto;
-}
-
-.ford-project-page .ford-full-width img {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-}
-
-
-/* PRESERVE COMPLETE ARTWORK */
-
-.ford-project-page .ford-gallery .ford-image {
-    min-height: 0;
-}
-
-.ford-project-page .ford-gallery .ford-image img {
-    object-fit: contain;
-}
-
-
-/* ==================================================
-   RESPONSIVE GALLERIES
-================================================== */
-
-@media (max-width: 1024px) {
-
-    .ford-project-page .ford-social-gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .ford-project-page .ford-motion-copy {
+        text-align: center;
+        max-width: 350px;
     }
 
-}
+    .ford-project-page .ford-motion-copy h3 {
+        font-size: 2rem;
+    }
 
-@media (max-width: 767px) {
+    .ford-project-page .ford-motion-copy p {
+        font-size: .95rem;
+    }
 
-    .ford-project-page .ford-three-gallery,
-    .ford-project-page .ford-sticker-gallery {
+    .ford-project-page .ford-three-gallery {
         grid-template-columns: 1fr;
-    }
-
-    .ford-project-page .ford-social-gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .ford-project-page .ford-gallery-title {
@@ -807,8 +737,14 @@
         margin-bottom: 15px;
     }
 
-    .ford-project-page .ford-sticker-gallery .ford-image {
-        padding: 20px;
+    .ford-project-page .ford-sticker-gallery {
+        gap: 8px;
+        margin: 15px auto;
     }
 
+    .ford-project-page .ford-sticker-gallery > .ford-sticker-card,
+    .ford-project-page .ford-sticker-gallery > .ford-image {
+        padding: 12px;
+        border-radius: 10px;
+    }
 }
