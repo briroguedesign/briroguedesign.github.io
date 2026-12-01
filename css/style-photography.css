@@ -393,3 +393,18 @@
         font-size: .85rem;
     }
 }
+
+/* PHOTOGRAPHY — ROUNDED CORNERS */
+
+.photography-gallery img {
+    display: block;
+    border-radius: 16px;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+    .photography-gallery img {
+        border-radius: 10px;
+    }
+}
