@@ -1042,3 +1042,19 @@
         transform: rotate(-12deg);
     }
 }
+/* MOBILE — HIDE PENCIL */
+
+@media (max-width: 767px) {
+    .services-hero-art {
+        display: none !important;
+    }
+
+    .services-hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-hero-copy {
+        display: block;
+        width: 100%;
+    }
+}
