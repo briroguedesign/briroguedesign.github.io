@@ -1,14 +1,22 @@
-/* BRIROGUE DESIGN | WORK */
+/* BRIROGUEDESIGN | WORK */
+
+/* ==================================================
+   HERO
+================================================== */
 
 .work-hero {
     position: relative;
     overflow: hidden;
+    isolation: isolate;
 
     background: var(--blue);
     color: var(--off-white);
 }
 
 .work-hero-content {
+    position: relative;
+    z-index: 1;
+
     padding-top: 85px;
     padding-bottom: 75px;
 }
@@ -29,7 +37,7 @@
     background-size: auto 100%;
 
     pointer-events: none;
-    z-index: 0;
+    z-index: -1;
 }
 
 .work-hero h1 {
@@ -67,6 +75,11 @@
     line-height: 1.2;
 }
 
+
+/* ==================================================
+   PORTFOLIO SECTION
+================================================== */
+
 .portfolio-section {
     background: var(--off-white);
     color: var(--blue);
@@ -74,6 +87,11 @@
     padding-top: 55px;
     padding-bottom: 90px;
 }
+
+
+/* ==================================================
+   PROJECT FILTERS
+================================================== */
 
 .work-filters {
     display: flex;
@@ -99,7 +117,6 @@
 
     font-family: "Aileron", Arial, sans-serif;
     font-weight: 400;
-
     font-size: .85rem;
 
     cursor: pointer;
@@ -110,14 +127,21 @@
         transform .2s ease;
 }
 
-.work-filter:hover {
-    transform: translateY(-2px);
+@media (hover: hover) and (pointer: fine) {
+    .work-filter:hover {
+        transform: translateY(-2px);
+    }
 }
 
 .work-filter.active {
     background: var(--blue);
     color: var(--off-white);
 }
+
+
+/* ==================================================
+   PROJECT GRID
+================================================== */
 
 .work-grid {
     display: grid;
@@ -223,160 +247,199 @@
     display: none;
 }
 
+
+/* ==================================================
+   TABLET
+================================================== */
+
 @media (max-width: 1024px) and (min-width: 701px) {
-.work-title span {
+
+    .work-title span {
         -webkit-text-stroke-width: 7px;
     }
 
-.work-hero-content {
+    .work-hero-content {
         padding-top: 70px;
         padding-bottom: 65px;
     }
 
-.work-hero h1 {
+    .work-hero h1 {
         font-size: clamp(6rem, 11vw, 8rem);
     }
 
-.work-hero::before {
+    .work-hero::before {
         width: 46%;
         background-size: auto 100%;
         background-position: right center;
     }
 
-.work-grid {
+    .work-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 35px 22px;
     }
 }
 
-@media (max-width: 700px) {
-.work-title span {
-        -webkit-text-stroke-width: 4px;
-    }
 
-.work-title span {
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 700px) {
+
+    .work-title span {
+        -webkit-text-stroke-width: 4px;
         line-height: .82;
     }
 
-.work-title span:nth-child(n) {
+    .work-title span:nth-child(n) {
         transform: none;
     }
 
-.work-hero {
+    .work-hero {
         overflow: hidden;
     }
 
-.work-hero::before {
+    .work-hero::before {
         width: 55%;
         height: 100%;
+
         right: 0;
         left: auto;
+
         background-size: auto 100%;
         background-position: right center;
+
         opacity: .45;
     }
 
-.work-hero-content {
+    .work-hero-content {
         padding-top: 58px;
         padding-bottom: 58px;
     }
 
-.work-hero h1 {
+    .work-hero h1 {
         max-width: 100%;
+
         font-size: clamp(3.9rem, 17vw, 5.3rem);
         line-height: .82;
     }
 
-.work-hero-content p {
+    .work-hero-content p {
         margin-top: 28px;
         font-size: .92rem;
     }
 
-.portfolio-section {
+    .portfolio-section {
         padding-top: 35px;
         padding-bottom: 62px;
     }
 
-.work-filters {
+    /* HORIZONTALLY SCROLLABLE FILTERS */
+
+    .work-filters {
         width: 100%;
+        box-sizing: border-box;
+
         flex-wrap: nowrap;
         gap: 9px;
-        margin-bottom: 35px;
+
+        margin-bottom: 31px;
+        padding-top: 4px;
         padding-bottom: 8px;
+
         overflow-x: auto;
+        overflow-y: hidden;
+
         scrollbar-width: none;
         -webkit-overflow-scrolling: touch;
     }
 
-.work-filters::-webkit-scrollbar {
+    .work-filters::-webkit-scrollbar {
         display: none;
     }
 
-.work-filter {
+    .work-filter {
         min-width: max-content;
         flex-shrink: 0;
+
         height: 34px;
         padding: 0 17px;
+
         font-size: .7rem;
+        white-space: nowrap;
     }
 
-.work-grid {
+    /* PROJECT GRID */
+
+    .work-grid {
         grid-template-columns: 1fr;
         row-gap: 35px;
     }
 
-.work-image-placeholder,
-.work-project-image {
+    .work-image-placeholder,
+    .work-project-image {
         aspect-ratio: 1.5 / 1;
         border-radius: 16px;
         overflow: hidden;
     }
 
-.work-project-heading {
+    .work-project-heading {
         margin-top: 14px;
     }
 
-.work-project-heading h2 {
+    .work-project-heading h2 {
         font-size: 1.15rem;
     }
 
-.work-project-heading span {
+    .work-project-heading span {
         font-size: 1.5rem;
     }
 
-.work-project-link > p {
+    .work-project-link > p {
         margin-top: 8px;
         font-size: .8rem;
     }
 }
 
+
+/* ==================================================
+   SMALL MOBILE SCREENS
+================================================== */
+
 @media (max-width: 430px) {
-.work-title span {
+
+    .work-title span {
         -webkit-text-stroke-width: 3px;
     }
 }
 
+
+/* ==================================================
+   RESPONSIVE HEADING OVERLAP
+================================================== */
+
 @media (max-width: 767px) {
-.work-title span {
+
+    .work-title span {
         line-height: .76;
         transform: none !important;
     }
 
-.work-title span + span {
+    .work-title span + span {
         margin-top: -.08em;
     }
 
-.work-hero-content {
+    .work-hero-content {
         padding-top: 48px;
         padding-bottom: 38px;
     }
 
-.work-hero h1 {
+    .work-hero h1 {
         font-size: clamp(3.7rem, 16vw, 5rem);
         line-height: .76;
     }
 
-.work-hero-content p {
+    .work-hero-content p {
         margin-top: 18px;
     }
 }
