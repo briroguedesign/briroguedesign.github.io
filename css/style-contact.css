@@ -13,35 +13,76 @@
     padding-top: 55px;
     padding-bottom: 80px;
 }
-.contact-intro { position: relative; min-width: 0; }
-.contact-title-wrap { position: relative; display: inline-block; max-width: 100%; }
+.contact-intro {
+    position: relative;
+    min-width: 0;
+    container-type: inline-size;
+}
+
+.contact-title-wrap {
+    position: relative;
+    display: block;
+    width: 100%;
+}
+
 .contact-intro h1 {
-    font-size: clamp(4rem, 7vw, 8rem);
+    font-size: clamp(2rem, 20cqw, 8rem);
     line-height: .72;
     letter-spacing: -.06em;
     color: var(--off-white);
-    -webkit-text-stroke: 9px var(--blue);
-    paint-order: stroke fill;
+    isolation: isolate;
 }
+
 .other-contact-info h2 {
-    font-size: clamp(3.5rem, 5vw, 5.5rem);
+    font-size: clamp(2rem, 16cqw, 5.5rem);
     line-height: .72;
+    letter-spacing: -.06em;
     margin-bottom: 45px;
     color: var(--blue);
-    -webkit-text-stroke: 9px var(--off-white);
-    paint-order: stroke fill;
+    isolation: isolate;
 }
-/* Separate line layers, matching the About page typography. */
+
+/* OVERLAPPING HEADING LAYERS */
+
 .contact-intro h1 span,
 .other-contact-info h2 span {
     display: block;
     position: relative;
+    white-space: nowrap;
     line-height: inherit;
-    -webkit-text-stroke: inherit;
     paint-order: stroke fill;
 }
+
+.contact-intro h1 span {
+    -webkit-text-stroke: .065em var(--blue);
+}
+
+.other-contact-info h2 span {
+    -webkit-text-stroke: .065em var(--off-white);
+}
+
 .contact-intro h1 span + span,
-.other-contact-info h2 span + span { margin-top: -.04em; }
+.other-contact-info h2 span + span {
+    margin-top: -.075em;
+}
+
+.contact-intro h1 span:nth-child(1),
+.other-contact-info h2 span:nth-child(1) {
+    z-index: 1;
+}
+
+.contact-intro h1 span:nth-child(2),
+.other-contact-info h2 span:nth-child(2) {
+    z-index: 2;
+}
+
+.contact-intro h1 span:nth-child(3) {
+    z-index: 3;
+}
+
+.contact-intro h1 span:nth-child(4) {
+    z-index: 4;
+}
 .contact-rays-placeholder {
     position: absolute;
     right: -30px;
@@ -136,7 +177,9 @@
 /* OTHER WAYS TO REACH ME */
 .contact-other { background: var(--off-white); color: var(--blue); padding: 70px 0; }
 .contact-other-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
-.other-contact-info { padding-right: 70px; min-width: 0; }
+.other-contact-info { padding-right: 70px;
+    min-width: 0;
+    container-type: inline-size; }
 .contact-links { display: flex; flex-direction: column; gap: 18px; }
 .contact-links a { display: flex; align-items: center; gap: 18px; width: fit-content; max-width: 100%; min-width: 0; font-size: 1.05rem; overflow-wrap: anywhere; }
 .contact-icon-placeholder {
