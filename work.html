@@ -7,10 +7,10 @@
 
     <meta
         name="description"
-        content="Explore selected branding, print, digital, social media, and photography work by BriRogue Design."
+        content="Explore selected branding, print, digital, social media, and photography work by briroguedesign."
     >
 
-    <title>work | brirogue design</title>
+    <title>work | briroguedesign</title>
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/style-work.css">
@@ -37,7 +37,7 @@
             <a class="logo" href="index.html">
                 <img
                     src="images/logo-white.svg"
-                    alt="BriRogue Design"
+                    alt="briroguedesign"
                 >
             </a>
 
@@ -382,7 +382,7 @@
     <div class="container br-footer-grid">
         <div class="br-footer-brand">
             <a href="index.html" class="br-footer-logo">
-                <img src="images/logo-white.svg" alt="BriRogue Design">
+                <img src="images/logo-white.svg" alt="briroguedesign">
             </a>
             <p class="br-footer-tagline">go rogue with your brand.</p>
         </div>
@@ -404,7 +404,7 @@
         </nav>
 
         <div class="br-footer-bottom">
-            <p>© 2026 brirogue design</p>
+            <p>© 2026 briroguedesign</p>
             <a class="br-footer-top" href="#">back to top ↑</a>
         </div>
     </div>
@@ -448,13 +448,13 @@
                 projects.forEach(project => {
 
                     const category =
-                        project.dataset.category;
+                        project.dataset.category.trim().split(/\s+/);
 
 
                     if (
                         selectedFilter === "all" ||
-                        category === selectedFilter
-                    ) {
+                        categories.includes(selectedFilter)
+                        ) {
 
                         project.classList.remove("project-hidden");
 
