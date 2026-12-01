@@ -309,3 +309,87 @@
         right: 5px;
     }
 }
+
+/* ==================================================
+   MORE PHOTOGRAPHY
+================================================== */
+
+.photography-more {
+    background: var(--off-white);
+    color: var(--blue);
+
+    padding: 65px 0;
+    text-align: center;
+}
+
+.photography-more h2 {
+    font-family: "Aileron", Arial, sans-serif;
+    font-weight: 900;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    letter-spacing: -.05em;
+    line-height: 1;
+}
+
+.photography-more p {
+    margin: 20px auto 28px;
+    max-width: 550px;
+
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.photography-instagram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 15px 26px;
+    border: 2px solid var(--blue);
+    border-radius: 100px;
+
+    background: var(--blue);
+    color: var(--off-white);
+
+    font-size: .95rem;
+    text-decoration: none;
+
+    transition:
+        transform .2s ease,
+        background .2s ease;
+}
+
+.photography-instagram img {
+    display: block;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+@media (hover: hover) {
+    .photography-instagram:hover {
+        transform: translateY(-3px);
+        background: var(--dark-blue);
+    }
+}
+
+@media (max-width: 767px) {
+
+    .photography-more {
+        padding: 40px 0;
+    }
+
+    .photography-more h2 {
+        font-size: 2.5rem;
+    }
+
+    .photography-more p {
+        font-size: .9rem;
+        margin: 16px auto 24px;
+    }
+
+    .photography-instagram {
+        padding: 12px 20px;
+        font-size: .85rem;
+    }
+}
