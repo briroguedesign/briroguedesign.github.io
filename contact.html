@@ -100,12 +100,13 @@
 
             <div class="contact-form-card">
 
-                <!--
-                    We'll connect this form to a real
-                    submission service later.
-                -->
+                
 
-                <form class="contact-form">
+                <form
+                    class="contact-form"
+                    action="https://formspree.io/f/meagbnjq"
+                    method="POST"
+                >
 
 
                     <!-- NAME + EMAIL -->
@@ -157,32 +158,16 @@
                             what’s this about? *
                         </label>
 
-                        <select
-                            id="project-type"
-                            name="project-type"
-                            required
-                        >
-
-                            <option value="" disabled selected>
-                                select an option
-                            </option>
-
-                            <option value="brand-design">
-                                brand design
-                            </option>
-
-                            <option value="campaign-marketing">
-                                campaign + marketing design
-                            </option>
-
-                            <option value="automotive-motorsport">
-                                automotive + motorsport design
-                            </option>
-
-                            <option value="other">
-                                something else
-                            </option>
-
+                        <select id="project-type" name="project-type" required>
+                            <option value="" disabled selected>select an option</option>
+                            <option value="Graphic Design &amp; Brand Identity">graphic design &amp; brand identity</option>
+                            <option value="Marketing &amp; Social Media Design">marketing &amp; social media design</option>
+                            <option value="Photography">photography</option>
+                            <option value="Motion Graphics &amp; Animation">motion graphics &amp; animation</option>
+                            <option value="Web &amp; Digital Design">web &amp; digital design</option>
+                            <option value="Automotive &amp; Motorsport Design">automotive &amp; motorsport design</option>
+                            <option value="Creative Collaborations">creative collaborations</option>
+                            <option value="Something Else">something else</option>
                         </select>
 
                     </div>
@@ -232,6 +217,8 @@
 
                     </div>
 
+
+                <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
 
                 </form>
 
@@ -391,6 +378,40 @@
         });
 
     }
+</script>
+
+<script>
+    const contactForm = document.querySelector(".contact-form");
+    const formStatus = document.getElementById("form-status");
+    const submitButton = contactForm.querySelector(".contact-submit");
+    const originalButtonText = submitButton.textContent;
+
+    contactForm.addEventListener("submit", async function (event) {
+        event.preventDefault();
+        if (submitButton.disabled) return;
+        submitButton.disabled = true;
+        submitButton.textContent = "sending...";
+        formStatus.className = "form-status";
+        formStatus.textContent = "";
+
+        try {
+            const response = await fetch(contactForm.action, {
+                method: "POST",
+                body: new FormData(contactForm),
+                headers: { "Accept": "application/json" }
+            });
+            if (!response.ok) throw new Error("Submission failed");
+            formStatus.classList.add("success");
+            formStatus.textContent = "you're officially rogue! your message has been sent. i'll be in touch soon!";
+            contactForm.reset();
+        } catch (error) {
+            formStatus.classList.add("error");
+            formStatus.textContent = "oops! something went wrong. please try again or email me directly at briroguedesign@gmail.com.";
+        } finally {
+            submitButton.disabled = false;
+            submitButton.textContent = originalButtonText;
+        }
+    });
 </script>
 
 </body>
