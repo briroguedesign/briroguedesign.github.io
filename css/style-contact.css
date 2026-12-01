@@ -644,3 +644,30 @@
         transition: none;
     }
 }
+/* ==================================================
+   CONTACT — SPEECH BUBBLE GRAPHIC
+================================================== */
+
+.contact-bubble {
+    display: block;
+    width: 85%;
+    max-width: 420px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .contact-bubble {
+        width: 80%;
+        max-width: 280px;
+    }
+
+    .contact-quote-area {
+        padding: 30px 0 10px;
+        min-height: 0;
+    }
+
+}
