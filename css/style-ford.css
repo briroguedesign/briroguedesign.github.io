@@ -886,3 +886,9 @@ MOBILE
         grid-column: 4 / 6;
     }
 }
+
+/* FORD RACING RECAP VIDEO */
+
+.ford-project-page .ford-motion-frame video {
+    background: #000;
+}
